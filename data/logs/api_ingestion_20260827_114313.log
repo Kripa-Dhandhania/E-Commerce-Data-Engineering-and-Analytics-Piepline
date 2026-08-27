@@ -1,0 +1,6 @@
+2026-08-27 11:43:13,472 - api_ingestion - INFO - Starting API ingestion for products
+2026-08-27 11:43:16,281 - api_ingestion - INFO - API Ingestion complete. Success: 100, Failed: 0
+2026-08-27 11:43:16,437 - api_ingestion - INFO - Successfully wrote 100 records to C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\bronze\api_products\api_products_20260827_114316.parquet
+2026-08-27 11:43:16,439 - api_ingestion - INFO - Starting API ingestion for customers
+2026-08-27 11:43:21,696 - api_ingestion - INFO - API Ingestion complete. Success: 200, Failed: 0
+2026-08-27 11:43:21,712 - api_ingestion - INFO - Successfully wrote 200 records to C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\bronze\api_customers\api_customers_20260827_114321.parquet

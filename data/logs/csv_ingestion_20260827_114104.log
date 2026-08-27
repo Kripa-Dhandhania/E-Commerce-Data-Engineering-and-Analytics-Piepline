@@ -1,0 +1,15 @@
+2026-08-27 11:41:04,099 - csv_ingestion - INFO - Starting CSV ingestion for customers
+2026-08-27 11:41:04,125 - csv_ingestion - INFO - Successfully read 1000 records from C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\raw\customers.csv
+2026-08-27 11:41:04,683 - csv_ingestion - INFO - Successfully wrote data to C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\bronze\customers\customers_20260827_114104.parquet
+2026-08-27 11:41:04,683 - csv_ingestion - INFO - Starting CSV ingestion for products
+2026-08-27 11:41:04,693 - csv_ingestion - INFO - Successfully read 100 records from C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\raw\products.csv
+2026-08-27 11:41:04,701 - csv_ingestion - INFO - Successfully wrote data to C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\bronze\products\products_20260827_114104.parquet
+2026-08-27 11:41:04,701 - csv_ingestion - INFO - Starting CSV ingestion for orders
+2026-08-27 11:41:04,726 - csv_ingestion - INFO - Successfully read 5000 records from C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\raw\orders.csv
+2026-08-27 11:41:04,751 - csv_ingestion - INFO - Successfully wrote data to C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\bronze\orders\orders_20260827_114104.parquet
+2026-08-27 11:41:04,751 - csv_ingestion - INFO - Starting CSV ingestion for order_items
+2026-08-27 11:41:04,780 - csv_ingestion - INFO - Successfully read 14945 records from C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\raw\order_items.csv
+2026-08-27 11:41:04,810 - csv_ingestion - INFO - Successfully wrote data to C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\bronze\order_items\order_items_20260827_114104.parquet
+2026-08-27 11:41:04,810 - csv_ingestion - INFO - Starting CSV ingestion for stores
+2026-08-27 11:41:04,818 - csv_ingestion - INFO - Successfully read 20 records from C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\raw\stores.csv
+2026-08-27 11:41:04,830 - csv_ingestion - INFO - Successfully wrote data to C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\bronze\stores\stores_20260827_114104.parquet
