@@ -1,6 +1,0 @@
-2026-08-27 11:42:13,074 - database_ingestion - INFO - Starting database ingestion for table payments
-2026-08-27 11:42:14,522 - database_ingestion - INFO - Successfully read 1000 records from payments
-2026-08-27 11:42:14,909 - database_ingestion - INFO - Successfully wrote data to C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\bronze\payments\payments_20260827_114214.parquet
-2026-08-27 11:42:14,909 - database_ingestion - INFO - Starting database ingestion for table shipments
-2026-08-27 11:42:15,399 - database_ingestion - INFO - Successfully read 1000 records from shipments
-2026-08-27 11:42:15,441 - database_ingestion - INFO - Successfully wrote data to C:\Users\User\OneDrive\Desktop\Data Project\ecommerce-data-engineering\data\bronze\shipments\shipments_20260827_114215.parquet
